@@ -1,0 +1,22 @@
+# 저장소에 올리지 않는 파일 (이 컴퓨터에만 보관)
+
+# 작업용 문서
+cafe-homepage-handoff.md
+cafe-homepage-brief.md
+cafe-info-confirmed.md
+site-plan.md
+page-guide.md
+menu.md
+
+# 원본 사진·폰트 원본·메뉴판 PDF (사이트에는 images/, fonts/의 웹용 파일을 씀)
+assets/
+
+# 미리보기·도구 설정
+preview/
+.claude/
+
+# 시스템 파일
+__MACOSX/
+.DS_Store
+Thumbs.db
+desktop.ini
