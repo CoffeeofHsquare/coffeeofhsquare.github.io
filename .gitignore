@@ -13,6 +13,7 @@ assets/
 
 # 미리보기·도구 설정
 preview/
+미리보기.bat
 .claude/
 
 # 시스템 파일
