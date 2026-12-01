@@ -52,9 +52,16 @@ p { margin: 0; }
 .brand span { font-family: var(--title); font-weight: 700; font-size: 19px; }
 .nav { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; width: 100%; margin: 0 -10px; }
 .nav::-webkit-scrollbar { display: none; }
-.nav a { flex: none; text-decoration: none; font-size: 15px; color: var(--sub); padding: 6px 10px; border-radius: 6px; }
+.nav a { flex: none; text-decoration: none; font-size: 15.5px; letter-spacing: -0.01em; color: var(--text); padding: 7px 13px; border-radius: 20px; transition: background 0.2s, color 0.2s; }
 .nav a:hover { color: var(--wine); background: var(--card); }
-.nav a[aria-current="page"] { color: var(--wine); background: var(--card); }
+.nav a[aria-current="page"] { color: var(--white); background: var(--wine); }
+
+/* 분류 바로가기 버튼 (메뉴 페이지) */
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
+.chips a { display: inline-flex; align-items: center; gap: 7px; text-decoration: none; color: var(--text); background: var(--white); border-radius: 22px; padding: 8px 16px 8px 13px; font-size: 15px; line-height: 1.4; box-shadow: 0 1px 0 var(--line), 0 2px 8px rgba(46, 42, 38, 0.06); transition: background 0.2s, color 0.2s; }
+.chips a::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--wine); }
+.chips a:hover { background: var(--wine); color: var(--white); }
+.chips a:hover::before { background: var(--white); }
 
 /* ===== 공통 요소 ===== */
 .eyebrow { font-family: var(--accent); font-size: 17px; color: var(--wine); margin-bottom: 10px; }
