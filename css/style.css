@@ -210,3 +210,17 @@ a.card .go { display: inline-block; margin-top: 10px; color: var(--wine); font-s
   .cake-list { grid-template-columns: 1fr 1fr; align-items: start; }
   .cake-list details.is-open { align-self: stretch; }
 }
+
+/* 화면 효과: 처음 들어올 때 나타나기 + 스크롤하면 떠오르기 */
+@keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: no-preference) {
+  .hero-grid > div:first-child > *, .page-head .wrap > * { animation: rise 0.8s ease both; }
+  .hero-grid > div:first-child > :nth-child(2), .page-head .wrap > :nth-child(2) { animation-delay: 0.12s; }
+  .hero-grid > div:first-child > :nth-child(3), .page-head .wrap > :nth-child(3) { animation-delay: 0.24s; }
+  .hero-grid > div:first-child > :nth-child(4), .page-head .wrap > :nth-child(4) { animation-delay: 0.36s; }
+  .hero-photo { animation: fade-in 1.2s ease 0.2s both; }
+  .hero > .wrap:last-child { animation: rise 0.8s ease 0.5s both; }
+  .reveal { opacity: 0; }
+  .reveal.in { animation: rise 0.8s ease both; }
+}
