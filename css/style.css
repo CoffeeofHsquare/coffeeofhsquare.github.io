@@ -94,6 +94,12 @@ p { margin: 0; }
 .page-head { padding: 44px 0 8px; }
 .page-head h1 { font-size: 34px; }
 
+/* ===== 좁은 휴대폰: 큰 제목이 한 줄에 들어가도록 ===== */
+@media (max-width: 759px) {
+  .page-head h1 { font-size: min(34px, 8.2vw); letter-spacing: -0.03em; }
+  .section h2 { font-size: min(28px, 7vw); letter-spacing: -0.03em; }
+}
+
 /* 목록·표 */
 .row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 9px 0; border-bottom: 1px dashed var(--line); }
 .row:last-child { border-bottom: 0; }
@@ -163,6 +169,11 @@ a.card .go { display: inline-block; margin-top: 10px; color: var(--wine); font-s
 .faq-group + .faq-group { margin-top: 36px; }
 .faq-group h2 { font-size: 22px; margin-bottom: 14px; }
 
+/* 홀케이크 목록 (펼침) */
+.cake-detail { display: grid; gap: 14px; }
+.cake-detail img { width: 100%; max-width: 440px; height: auto; border-radius: 10px; }
+.cake-detail p { max-width: 440px; }
+
 /* ===== 하단 ===== */
 .site-footer { margin-top: 88px; padding: 36px 0 48px; border-top: 1px solid var(--line); font-size: 14px; color: var(--sub); }
 .site-footer .name { font-family: var(--title); font-weight: 700; font-size: 20px; color: var(--text); margin-bottom: 8px; }
@@ -188,4 +199,6 @@ a.card .go { display: inline-block; margin-top: 10px; color: var(--wine); font-s
   .grid-3 { grid-template-columns: repeat(3, 1fr); }
   .gallery { grid-template-columns: repeat(4, 1fr); }
   .facts { grid-template-columns: 1fr 1fr; }
+  .cake-list { grid-template-columns: 1fr 1fr; align-items: start; }
+  .cake-list details.is-open { align-self: stretch; }
 }
