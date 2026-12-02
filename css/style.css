@@ -156,6 +156,7 @@ a.card .go { display: inline-block; margin-top: 10px; color: var(--wine); font-s
 .badge.ended { border-color: var(--line); color: var(--sub); }
 .notice-item h2, .notice-item h3 { font-size: 20px; }
 .notice-item p { color: var(--sub); margin-top: 8px; }
+.notice-item img { width: 100%; max-width: 320px; margin-top: 14px; border-radius: 10px; }
 
 .faq { display: grid; gap: 10px; }
 .faq details { background: var(--white); border: 1px solid var(--line); border-radius: 12px; padding: 0 20px; }
